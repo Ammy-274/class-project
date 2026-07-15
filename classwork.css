@@ -1,0 +1,84 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    background-color: rebeccapurple 10px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#{
+h1 {
+    color: purple;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+}
+
+.icons i {
+    color: rgb(147, 14, 36);
+}
+
+.icons input {
+    border: none;
+    outline: none;
+}
+
+.icons {
+    display: flex;
+    gap: 10;
+    width: 160px;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 20px rgb(153, 144, 104);
+}
+
+.terms {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    cursor: pointer;
+    padding: 05px;
+}
+
+button {
+    color: rgb(13, 11, 11);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 16px;
+    width: 50px;
+    border-radius: 20px;
+    border: none;
+
+}
+
+button.hover {
+    opacity: 5;
+}
+
+footer {
+    color: rgb(119, 68, 117);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 20px rgb(153, 144, 104);
+
+}
+
+h2 {
+    color: purple;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.hello {
+    display: flex;
+    gap: 10;
+    width: 160px;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 20px rgb(153, 144, 104);
+    background-color: blueviolet;
+}
